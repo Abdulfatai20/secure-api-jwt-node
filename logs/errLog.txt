@@ -1,0 +1,41 @@
+20250726	11:13:10	6708d5c4-682e-4d98-9420-2808490096c7	Error: Not allowed by CORS
+20250726	11:13:31	d4be9a10-2dde-41fd-b853-9de20b5a2f5d	Error: Not allowed by CORS
+20250726	11:32:14	7adaabbd-ca74-42a1-927f-85d1815c92e9	Error: Not allowed by CORS
+20250726	11:32:14	3355172b-587f-4ffe-ac32-d01bfc9d7db5	Error: Not allowed by CORS
+20250726	11:32:36	ad3e1096-cbe6-4baa-b1a7-f8c0deb12401	Error: Not allowed by CORS
+20250726	11:32:36	9fa2ab3c-b5f9-4363-ae6a-3870d0acc6ba	Error: Not allowed by CORS
+20250726	11:32:43	a7f44b1b-5f74-4932-afeb-b93d3b9bf9a9	Error: Not allowed by CORS
+20250726	11:32:43	cc846c67-8fe9-44eb-a9d0-296165d068a6	Error: Not allowed by CORS
+20250726	20:53:04	7576ff71-40e9-448f-a36f-f79c123cfb34	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	20:55:56	6d35fbd5-6d18-463d-aea3-ef0515e891cd	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	20:55:57	67624da8-1563-45f1-b0fc-004304dc1df6	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	21:03:24	79213f49-ea36-4466-b1c5-860851d85e9e	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	21:05:44	9a4582fb-d062-41ea-882d-c557ea3b3096	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	21:05:45	5e015413-2e8a-4279-bf96-dccd78c4c48f	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	21:07:03	4e3e6db8-d86a-4b3a-a049-ffff0022495f	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250726	21:07:06	38465a97-57c8-44b2-a1cf-ce9cf7a1fe0b	Error: ENOENT: no such file or directory, stat 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\routes\subdir\index.html'
+20250727	01:08:47	67b27f8e-7f0d-4355-9ea0-270ce2f4ebd6	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250727	01:12:10	9e7df2d4-5af8-49be-8dda-9fedfa3df02f	TypeError: res.json(...).delete is not a function
+20250727	16:57:47	8bbe46fc-d519-47d9-b100-b05ebdd4507e	SyntaxError: Expected double-quoted property name in JSON at position 9 (line 1 column 10)
+20250727	16:57:57	9bc07bf6-74f1-48b3-bc8a-efa99ea7c94d	ReferenceError: employee is not defined
+20250728	18:50:36	4eedb1d6-6b28-413e-b043-63db232f1f29	Error: ENOENT: no such file or directory, open 'C:\Users\Mahmood Abdulfatai\Desktop\Node\tut5\view\users.json'
+20250728	19:01:43	3487afcf-1670-4206-919c-9d609cbff205	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20250728	19:26:02	19803088-68a5-4dbe-8b96-b5ce7c171531	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20250730	14:24:03	4bdeece8-a60f-4d16-897b-7c1fd70b93ea	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:29:43	16145d2a-a72f-454c-80bb-55c1a44a5025	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:30:11	3500a118-1c06-4820-ac5f-60bdba200cb3	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:32:15	65519327-1a49-441b-9121-e9bf78fb65eb	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:33:11	838db9b3-e755-4d15-871f-9bdd28829f8a	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:50:05	4bafaaf2-8612-4f3d-90b3-d5d39f21d565	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250730	14:50:43	b9b5c03a-1ce8-4b24-a5cc-5bf097a7b79c	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250731	09:13:18	1f808eb4-3fd7-48f7-9c01-fee5e4cd0f42	Error: data and hash arguments required
+20250731	09:13:35	cab29a41-2ce5-4443-b36e-46febfb91bd0	Error: data and hash arguments required
+20250731	09:13:39	f9e2403d-a41c-4c0a-92bb-cbbdbfb9deeb	Error: data and hash arguments required
+20250731	09:13:40	8d93d775-f8c9-45d7-9d99-d063c735208b	Error: data and hash arguments required
+20250731	09:14:04	736bdd40-7c07-4e48-b8b7-3c0732925c32	Error: data and hash arguments required
+20250731	09:14:55	666835cd-610b-4a0f-ba57-1cb492dcd18e	Error: data and hash arguments required
+20250731	09:14:57	cf7b79c8-eff8-43c2-8e3d-f77721bdac54	Error: data and hash arguments required
+20250731	09:19:17	7a7d02f9-3912-483e-a471-60c682ba85a9	Error: data and hash arguments required
+20250731	09:19:19	010ef641-326e-4d87-8831-e29e1d9958de	Error: data and hash arguments required
+20250801	17:41:49	33773a1a-543a-41c0-9be6-f85b564aae3e	CastError: Cast to ObjectId failed for value "4" (type string) at path "_id" for model "User"
+20250801	17:41:55	955a9a7b-05fa-4c77-af0b-9ee6d0836f4c	CastError: Cast to ObjectId failed for value "3" (type string) at path "_id" for model "User"

@@ -1,15 +1,48 @@
-# "Node.js Tutorial - How to Build a Web Server"
+# Secure REST API with JWT and Role-Based Access
 
-✅ [Check out my YouTube Channel with all of my tutorials](https://www.youtube.com/DaveGrayTeachesCode).
+This is a Node.js + Express backend server with:
 
-**Description:**
+- User registration and login
+- JWT authentication (access & refresh tokens)
+- Role-based access control (RBAC)
+- Protected routes using middleware
+- MongoDB with Mongoose
+- Secure cookie handling
+- CORS + logging + modular architecture
 
-This repository shares the code applied during the Youtube tutorial. The tutorial is part of a [Node.js for Beginners Playlist](https://www.youtube.com/playlist?list=PL0Zuz27SZ-6PFkIxaJ6Xx_X46avTM1aYw) on my channel.  
+## Features
 
-[YouTube Tutorial](https://youtu.be/3ZAKY-CDKog) for this repository.
+- 🔐 JWT-based authentication
+- 🧑‍🤝‍🧑 Admin, Editor, User roles
+- 🧾 Token refresh system
+- 🗃 MongoDB with Mongoose
+- 🍪 Secure cookies and HTTP-only storage
+- ⚙️ Environment variables via `.env`
 
-I suggest completing my [8 hour JavaScript course tutorial video](https://youtu.be/EfAl9bwzVZk) if you are new to Javascript.
+## Routes
 
-### Academic Honesty
+| Route        | Method | Description                  |
+|--------------|--------|------------------------------|
+| `/register`  | POST   | Register a new user          |
+| `/auth`      | POST   | Login and get access token   |
+| `/refresh`   | GET    | Refresh access token         |
+| `/logout`    | POST   | Clear refresh token cookie   |
+| `/users`     | GET    | (Admin only) Get all users   |
+| `/employees` | GET    | Protected - Get employees    |
 
-**DO NOT COPY FOR AN ASSIGNMENT** - Avoid plagiargism and adhere to the spirit of this [Academic Honesty Policy](https://www.freecodecamp.org/news/academic-honesty-policy/).
+# User Routes (/users) — Admin only
+Method	     Endpoint	        Description	            
+GET	        `/users`            Get all users	                
+GET 	    `/users/:id`	    Get single user                
+DELETE	    `/users`	        Delete user (send ID in body)   
+
+
+# Employee Routes (/employees)
+Method	     Endpoint	         Description	                    Roles Allowed
+GET	        `/employees`         Get all employees	                All Authenticated
+GET 	    `/employees/:id`	 Get employee by ID	                All Authenticated
+POST	    `/employees`	     Create new employee	            Admin, Editor
+PUT	        `/employees`	     Update employee (send in body)	    Admin, Editor
+DELETE	    `/employees`	     Delete employee (send ID in body)  Admin only
+
+
