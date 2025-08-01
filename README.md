@@ -38,11 +38,11 @@ DELETE	    `/users`	        Delete user (send ID in body)
 
 
 # Employee Routes (/employees)
-Method	     Endpoint	         Description	                    Roles Allowed
-GET	        `/employees`         Get all employees	                All Authenticated
-GET 	    `/employees/:id`	 Get employee by ID	                All Authenticated
-POST	    `/employees`	     Create new employee	            Admin, Editor
-PUT	        `/employees`	     Update employee (send in body)	    Admin, Editor
-DELETE	    `/employees`	     Delete employee (send ID in body)  Admin only
+Method	        Endpoint	                Description	                        Roles Allowed
+GET	            `/employees`                Get all employees	                All Authenticated
+GET 	        `/employees/:id`	        Get employee by ID	                All Authenticated
+POST	        `/employees`	            Create new employee	                Admin, Editor
+PUT	            `/employees`	            Update employee (send in body)	    Admin, Editor
+DELETE	        `/employees`	            Delete employee (send ID in body)   Admin only
 
 
